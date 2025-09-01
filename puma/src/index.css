@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;               /* Firefox üçün nazik scrollbar */
+  scrollbar-color: black transparent;  /* Firefox üçün: xətt + fon */
+}
+
+/* Chrome, Safari, Edge üçün */
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px; /* Alt scrollbar hündürlüyü */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* Track arxa fonu */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: black;     /* Xəttin özü qara */
+  border-radius: 10px;         /* Yumru künclər */
+}
+
+/* Scrollbar for Webkit browsers (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  height: 6 px; /* nazik scroll */
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; /* track rəngi */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: black; /* scroll bar rəngi */
+  border-radius: 3px;
+}
+
+/* Firefox üçün */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: black transparent;
+}
+
+
